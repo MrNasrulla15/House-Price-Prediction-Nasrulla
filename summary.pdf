@@ -1,0 +1,218 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 4062 >>
+stream
+BT
+/F2 22 Tf
+1 0 0 1 54 738 Tm
+(House Price Prediction) Tj
+/F1 14 Tf
+1 0 0 1 54 710 Tm
+(Executive Summary Report) Tj
+/F1 10 Tf
+1 0 0 1 54 686 Tm
+() Tj
+/F1 10 Tf
+1 0 0 1 54 678 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 672 Tm
+(1. Project Objective) Tj
+/F1 10 Tf
+1 0 0 1 54 654 Tm
+(Build and compare regression models that predict house prices from measurable property) Tj
+/F1 10 Tf
+1 0 0 1 54 640 Tm
+(characteristics, while identifying the factors that most influence pricing decisions.) Tj
+/F1 10 Tf
+1 0 0 1 54 626 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 620 Tm
+(2. Dataset Overview) Tj
+/F1 10 Tf
+1 0 0 1 54 602 Tm
+(The analysis uses Housing.csv, which contains 545 property records and 13 total columns: 12) Tj
+/F1 10 Tf
+1 0 0 1 54 588 Tm
+(predictor features plus the target variable, price. The dataset includes area, bedroom and) Tj
+/F1 10 Tf
+1 0 0 1 54 574 Tm
+(bathroom counts, stories, parking, furnishing status, and amenity indicators such as main-) Tj
+/F1 10 Tf
+1 0 0 1 54 560 Tm
+(road access, basement, air conditioning, and preferred area.) Tj
+/F1 10 Tf
+1 0 0 1 54 546 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 540 Tm
+(3. Data Cleaning Summary) Tj
+/F1 10 Tf
+1 0 0 1 54 522 Tm
+(The dataset was checked for missing values and duplicate records. Categorical text columns) Tj
+/F1 10 Tf
+1 0 0 1 54 508 Tm
+(were converted into numeric indicator variables using one-hot encoding with drop_first=True,) Tj
+/F1 10 Tf
+1 0 0 1 54 494 Tm
+(creating a model-ready feature matrix with 13 encoded predictor columns.) Tj
+/F1 10 Tf
+1 0 0 1 54 480 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 474 Tm
+(4. Model Results) Tj
+/F1 10 Tf
+1 0 0 1 54 456 Tm
+(Two regression models were trained using an 80/20 train-test split with random_state=42 and) Tj
+/F1 10 Tf
+1 0 0 1 54 442 Tm
+(evaluated using MAE, RMSE, and R2 score.) Tj
+/F1 10 Tf
+1 0 0 1 54 428 Tm
+(Linear Regression: MAE INR 970,043 | RMSE INR 1,324,507 | R2 Score 0.6529) Tj
+/F1 10 Tf
+1 0 0 1 54 414 Tm
+(Random Forest Regressor: MAE INR 1,021,546 | RMSE INR 1,400,566 | R2 Score 0.6119) Tj
+/F1 10 Tf
+1 0 0 1 54 400 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 394 Tm
+(5. Best Performing Model) Tj
+/F1 10 Tf
+1 0 0 1 54 376 Tm
+(Linear Regression performed better on this train-test split, with lower MAE and RMSE and a) Tj
+/F1 10 Tf
+1 0 0 1 54 362 Tm
+(higher R2 score than the default Random Forest model. This suggests the relationship between) Tj
+/F1 10 Tf
+1 0 0 1 54 348 Tm
+(the available features and price is largely additive and close to linear for this dataset.) Tj
+/F1 10 Tf
+1 0 0 1 54 334 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 328 Tm
+(6. Key Insights) Tj
+/F1 10 Tf
+1 0 0 1 54 310 Tm
+(- Property area is the strongest predictor of price.) Tj
+/F1 10 Tf
+1 0 0 1 54 296 Tm
+(- Bathrooms have a strong positive impact on property value.) Tj
+/F1 10 Tf
+1 0 0 1 54 282 Tm
+(- Air conditioning, parking availability, and number of stories positively influence) Tj
+/F1 10 Tf
+1 0 0 1 54 268 Tm
+(  prices.) Tj
+/F1 10 Tf
+1 0 0 1 54 254 Tm
+(- Bedroom count has a smaller standalone impact once area and bathrooms are considered.) Tj
+/F1 10 Tf
+1 0 0 1 54 240 Tm
+(- House prices are right-skewed, with a smaller high-price segment pulling the average) Tj
+/F1 10 Tf
+1 0 0 1 54 226 Tm
+(  upward.) Tj
+/F1 10 Tf
+1 0 0 1 54 212 Tm
+() Tj
+/F2 13 Tf
+1 0 0 1 54 206 Tm
+(7. Business Recommendations) Tj
+/F1 10 Tf
+1 0 0 1 54 188 Tm
+(- Price primarily on usable area, then adjust for bathrooms, parking, stories, and) Tj
+/F1 10 Tf
+1 0 0 1 54 174 Tm
+(  amenities.) Tj
+/F1 10 Tf
+1 0 0 1 54 160 Tm
+(- Highlight air conditioning and parking in listings because they support higher perceived) Tj
+/F1 10 Tf
+1 0 0 1 54 146 Tm
+(  value.) Tj
+/F1 10 Tf
+1 0 0 1 54 132 Tm
+(- Treat high-end properties separately and supplement model estimates with local) Tj
+/F1 10 Tf
+1 0 0 1 54 118 Tm
+(  comparables.) Tj
+/F1 10 Tf
+1 0 0 1 54 104 Tm
+(- Use the model as a first-pass valuation tool, supported by market knowledge.) Tj
+/F1 10 Tf
+1 0 0 1 54 90 Tm
+(- Collect richer data such as exact neighborhood, property age, and lot size to improve) Tj
+/F1 10 Tf
+1 0 0 1 54 76 Tm
+(  future accuracy.) Tj
+/F1 10 Tf
+1 0 0 1 54 62 Tm
+() Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Length 515 >>
+stream
+BT
+/F2 13 Tf
+1 0 0 1 54 738 Tm
+(8. Final Conclusion) Tj
+/F1 10 Tf
+1 0 0 1 54 720 Tm
+(This project demonstrates a complete data analytics and machine learning workflow, from) Tj
+/F1 10 Tf
+1 0 0 1 54 706 Tm
+(dataset inspection and preprocessing to model comparison and business-ready insight. It is) Tj
+/F1 10 Tf
+1 0 0 1 54 692 Tm
+(suitable for a portfolio because it shows practical skills in EDA, regression modeling,) Tj
+/F1 10 Tf
+1 0 0 1 54 678 Tm
+(evaluation, visualization, and stakeholder communication.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 7 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+7 0 obj
+<< /Type /Pages /Kids [ 5 0 R 6 0 R ] /Count 2 >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 7 0 R >>
+endobj
+9 0 obj
+<< /Title (House Price Prediction Executive Summary) /Author (Nasrulla) /Producer (Codex generated portfolio summary) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000004268 00000 n 
+0000004834 00000 n 
+0000004970 00000 n 
+0000005106 00000 n 
+0000005171 00000 n 
+0000005220 00000 n 
+trailer
+<< /Size 10 /Root 8 0 R /Info 9 0 R >>
+startxref
+5356
+%%EOF
